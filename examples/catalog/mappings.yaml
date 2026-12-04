@@ -1,0 +1,16 @@
+mappings:
+  - control: CTL-ACCESS-01
+    obligations: [OBL-SEC-03, OBL-DP-01]
+    coverage: full
+  - control: CTL-ENC-01
+    obligation: OBL-DP-01
+    coverage: partial
+    rationale: Encryption addresses confidentiality but not availability.
+  - control: CTL-BACKUP-01
+    obligations: [OBL-SEC-05]
+  - control: CTL-ROPA-01
+    obligation: OBL-DP-07
+  - control: CTL-QA-01
+    obligation: OBL-ENG-02
+  - control: CTL-ACCEPT-01
+    obligation: OBL-STD-01

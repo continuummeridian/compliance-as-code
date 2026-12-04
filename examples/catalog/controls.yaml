@@ -1,0 +1,32 @@
+controls:
+  - id: CTL-ACCESS-01
+    title: Quarterly access review
+    owner: Head of Engineering
+    frequency: quarterly
+    description: Review of all production and admin accounts with sign-off by the system owner.
+    tags: [security]
+  - id: CTL-BACKUP-01
+    title: Backup and restore test
+    owner: Platform Lead
+    frequency: quarterly
+    automated: true
+    description: Automated nightly backups with a quarterly restore test to an isolated environment.
+  - id: CTL-ROPA-01
+    title: Record of processing maintained
+    owner: Data Protection Lead
+    frequency: semiannual
+    description: The record of processing is reviewed and re-approved twice a year.
+  - id: CTL-ENC-01
+    title: Encryption at rest and in transit
+    owner: Platform Lead
+    frequency: annual
+    automated: true
+  - id: CTL-QA-01
+    title: Two-person technical review
+    owner: Director
+    frequency: event
+    description: Every client deliverable is reviewed by a second qualified engineer before issue.
+  - id: CTL-ACCEPT-01
+    title: Asset acceptance checklist
+    owner: Engineering Lead
+    frequency: event

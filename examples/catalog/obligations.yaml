@@ -1,0 +1,42 @@
+# Example obligations. Summaries are our own paraphrases; no source text is reproduced.
+obligations:
+  - id: OBL-DP-01
+    source: UK GDPR
+    reference: Art. 5(1)(f)
+    summary: Process personal data securely, including protection against unauthorised access and loss.
+    tags: [data-protection, security]
+  - id: OBL-DP-07
+    source: UK GDPR
+    reference: Art. 30
+    summary: Maintain a record of processing activities.
+    tags: [data-protection, records]
+  - id: OBL-DP-11
+    source: UK GDPR
+    reference: Art. 33
+    summary: Notify the regulator of qualifying personal data breaches without undue delay.
+    tags: [data-protection, incident]
+  - id: OBL-SEC-03
+    source: Internal policy ISP-2
+    reference: Section 4
+    summary: Review privileged and user access to production systems at least quarterly.
+    tags: [security, access]
+  - id: OBL-SEC-05
+    source: Client contract C-104
+    reference: Schedule 3, para 2
+    summary: Keep recoverable backups of client project data and test restoration.
+    tags: [security, resilience]
+  - id: OBL-STD-01
+    source: EX-100:2024
+    reference: "5.3"
+    summary: Apply post-installation acceptance criteria to every rehabilitated asset.
+    tags: [engineering, standards]
+  - id: OBL-ENG-02
+    source: Client contract C-104
+    reference: Schedule 1, para 7
+    summary: Deliver technical reports through a documented quality review.
+    tags: [quality]
+  - id: OBL-OLD-09
+    source: Superseded policy ISP-1
+    reference: Section 9
+    summary: Legacy requirement retained for audit trail only.
+    in_scope: false

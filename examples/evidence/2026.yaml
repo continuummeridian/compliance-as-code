@@ -1,0 +1,29 @@
+evidence:
+  - control: CTL-ACCESS-01
+    collected: 2026-03-28
+    description: Q1 access review sign-off
+    location: drive://Compliance/Evidence/2026/Q1-access-review.pdf
+  - control: CTL-ACCESS-01
+    collected: 2026-06-27
+    description: Q2 access review sign-off
+  - control: CTL-ACCESS-01
+    collected: 2026-09-30
+    description: Q3 access review sign-off
+  - control: CTL-BACKUP-01
+    collected: 2026-03-15
+    description: Restore test report
+  - control: CTL-BACKUP-01
+    collected: 2026-06-30
+    description: Restore test report
+  - control: CTL-ROPA-01
+    collected: 2026-07-01
+    description: ROPA review minutes
+  - control: CTL-ENC-01
+    collected: 2026-02-10
+    description: Configuration export showing encryption settings
+  - control: CTL-QA-01
+    collected: 2026-11-20
+    description: Review record for client report R-221
+  - control: CTL-ACCEPT-01
+    collected: 2026-10-02
+    description: Acceptance checklist for asset batch B-14
