@@ -1,6 +1,6 @@
 """compliance-as-code: controls, obligations and evidence as YAML.
 
-Maintained by Continuum Meridian Ventures Limited
+Maintained by Continuum Meridian Ventures Ltd
 """
 
 from .checks import Finding, Level, Result, run_checks

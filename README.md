@@ -4,7 +4,7 @@
 
 Most compliance programmes live in spreadsheets that drift out of date the day they are signed off. `compliance-as-code` treats your control framework the way engineers treat infrastructure: declared in text, reviewed in pull requests, checked automatically, and reported on from a single source of truth.
 
-Published by [Continuum Meridian Ventures Limited](https://continuummeridian.com). Used inside our Standards Transition Intelligence (STI) engagements to keep clients' obligations, controls and evidence aligned while the standards underneath them change.
+Published by [Continuum Meridian Ventures Ltd](https://continuummeridian.com). Used inside our Standards Transition Intelligence (STI) engagements to keep clients' obligations, controls and evidence aligned while the standards underneath them change.
 
 ## Concepts
 
@@ -56,4 +56,4 @@ Add `cac check compliance/` to CI and a failing check blocks the merge, just as 
 
 ## Licence
 
-Apache 2.0. © 2026 Continuum Meridian Ventures Limited, registered in England and Wales, company number 17570258.
+Apache 2.0. © 2026 Continuum Meridian Ventures Ltd, registered in England and Wales, company number 17570258.
