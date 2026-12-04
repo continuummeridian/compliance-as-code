@@ -1,4 +1,7 @@
-# Example obligations. Summaries are our own paraphrases; no source text is reproduced.
+# Worked example modelled on the kinds of projects our team has delivered.
+# Names, identifiers, dates and figures are invented, so no client or licensed
+# material is included.
+# Obligation summaries are our own paraphrases; no source text is reproduced.
 obligations:
   - id: OBL-DP-01
     source: UK GDPR
