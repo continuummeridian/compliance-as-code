@@ -78,7 +78,8 @@ def merge(cat: Catalog, data: dict[str, Any], origin: str) -> list[str]:
             raise CatalogError(f"{w}: needs 'control' and 'obligation(s)'") from exc
         cov = _enum(Coverage, m.get("coverage", "full"), w)
         for ob in obls:
-            cat.mappings.append(Mapping(control=ctl, obligation=ob, coverage=cov, rationale=str(m.get("rationale", ""))))
+            rationale = str(m.get("rationale", ""))
+            cat.mappings.append(Mapping(control=ctl, obligation=ob, coverage=cov, rationale=rationale))
     for i, e in enumerate(data.get("evidence", []) or []):
         w = f"{origin}:evidence[{i}]"
         if "control" not in e or "collected" not in e:

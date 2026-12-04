@@ -40,9 +40,9 @@ class Coverage(str, Enum):
 @dataclass(frozen=True)
 class Obligation:
     id: str
-    source: str          # e.g. "UK GDPR", "Contract C-104", "EX-100:2024"
-    reference: str       # article / clause / schedule reference
-    summary: str         # your own paraphrase, never the source text
+    source: str  # e.g. "UK GDPR", "Contract C-104", "EX-100:2024"
+    reference: str  # article / clause / schedule reference
+    summary: str  # your own paraphrase, never the source text
     in_scope: bool = True
     tags: tuple[str, ...] = ()
 
@@ -89,5 +89,7 @@ class Catalog:
         return [m for m in self.mappings if m.control == control_id and m.obligation in self.obligations]
 
     def latest_evidence(self, control_id: str, as_of: date | None = None) -> Evidence | None:
-        items = [e for e in self.evidence if e.control == control_id and (as_of is None or e.collected <= as_of)]
+        items = [
+            e for e in self.evidence if e.control == control_id and (as_of is None or e.collected <= as_of)
+        ]
         return max(items, key=lambda e: e.collected, default=None)

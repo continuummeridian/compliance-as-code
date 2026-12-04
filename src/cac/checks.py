@@ -64,9 +64,11 @@ def run_checks(cat: Catalog, as_of: date, duplicates: list[str] | None = None) -
         add(Finding(Level.ERROR, "CAC101", "catalogue", msg))
     for m in cat.mappings:
         if m.control not in cat.controls:
-            add(Finding(Level.ERROR, "CAC102", m.control, f"mapping refers to unknown control (→ {m.obligation})"))
+            add(Finding(Level.ERROR, "CAC102", m.control, f"unknown control in mapping (→ {m.obligation})"))
         if m.obligation not in cat.obligations:
-            add(Finding(Level.ERROR, "CAC103", m.obligation, f"mapping refers to unknown obligation (← {m.control})"))
+            add(
+                Finding(Level.ERROR, "CAC103", m.obligation, f"unknown obligation in mapping (← {m.control})")
+            )
     for e in cat.evidence:
         if e.control not in cat.controls:
             add(Finding(Level.ERROR, "CAC104", e.control, "evidence recorded against unknown control"))
@@ -85,7 +87,8 @@ def run_checks(cat: Catalog, as_of: date, duplicates: list[str] | None = None) -
             r.obligations_fully_covered += 1
         else:
             r.obligations_partially_covered += 1
-            add(Finding(Level.WARNING, "CAC202", ob.id, f"only partially covered by {', '.join(m.control for m in maps)}"))
+            by = ", ".join(m.control for m in maps)
+            add(Finding(Level.WARNING, "CAC202", ob.id, f"only partially covered by {by}"))
 
     # Ownership and orphans
     for c in sorted(cat.controls.values(), key=lambda c: c.id):

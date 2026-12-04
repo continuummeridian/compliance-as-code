@@ -16,8 +16,11 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="cac", description="Compliance as code: check and report.")
     p.add_argument("--version", action="version", version=f"compliance-as-code {__version__}")
     sub = p.add_subparsers(dest="cmd", required=True)
-    for name, hlp in (("check", "run gap analysis"), ("report", "write a status report"),
-                      ("matrix", "control/obligation matrix as CSV")):
+    for name, hlp in (
+        ("check", "run gap analysis"),
+        ("report", "write a status report"),
+        ("matrix", "control/obligation matrix as CSV"),
+    ):
         s = sub.add_parser(name, help=hlp)
         s.add_argument("path", help="directory (or single file) containing the catalogue")
         s.add_argument("--as-of", type=date.fromisoformat, default=None)
@@ -44,8 +47,10 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.write(to_markdown(cat, res) if args.format == "markdown" else to_json(res) + "\n")
         return 0
 
-    print(f"Coverage: {res.coverage}% of obligations fully covered "
-          f"({res.obligations_fully_covered}/{res.obligations_in_scope})")
+    print(
+        f"Coverage: {res.coverage}% of obligations fully covered "
+        f"({res.obligations_fully_covered}/{res.obligations_in_scope})"
+    )
     print(f"Controls: {res.controls}, evidence items: {res.evidence_items}")
     for f in res.findings:
         if f.level is not Level.INFO:
